@@ -25,7 +25,7 @@ export default function Home({ allPostsData }) {
       </Head>
       <section>
         <p className={utilStyle.headingMd}>
-          私はフロントエンドエンジニアで、ReactとNext.jsを勉強中です。
+          私はフロントエンドエンジニアで、ReactとNext.jsを勉強中です。このブログは勉強用です。
         </p>
       </section>
 
